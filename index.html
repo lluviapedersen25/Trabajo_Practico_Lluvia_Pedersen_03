@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>This.html</title>
+  <style>
+    .button {
+      padding: 15px 30px;
+      font-size: 16px;
+      margin: 10px;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .on {
+      background-color: green;
+    }
+
+    .off {
+      background-color: red;
+    }
+
+    img {
+      width: 100px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h2>Botones en this</h2>
+
+  <!-- Botones que controlan estado y visibilidad del ninja -->
+  <button class="button off" onclick="toggleAll(this)">OFF</button>
+  <button class="button off" onclick="toggleAll(this)">OFF</button>
+  <button class="button off" onclick="toggleAll(this)">OFF</button>
+
+  <div id="contenedor-ninjas">
+    <img src="Ninja.jpg" alt="ninja" onclick="hide(this)">
+    <img src="Ninja.jpg" alt="ninja" onclick="hide(this)">
+    <img src="Ninja.jpg" alt="ninja" onclick="hide(this)">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
